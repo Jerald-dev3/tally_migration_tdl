@@ -110,7 +110,7 @@
 	Belongs To: Yes
 	Filter : WebStatus
 	Fetch: Name, Parent
-	Filter: NonDebtors, NonCreditors
+	;; Filter: NonDebtors, NonCreditors
 	
 	[System: Formula]
 		
